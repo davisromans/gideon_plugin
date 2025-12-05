@@ -1,0 +1,15 @@
+<key>NSMicrophoneUsageDescription</key>
+<string>We need access to the microphone for Push-to-Talk (PTT) communication with nearby devices.</string>
+
+<key>NSLocalNetworkUsageDescription</key>
+<string>We need to access the local network to discover and connect with other P2P devices using Multipeer Connectivity.</string>
+
+<key>UIBackgroundModes</key>
+<array>
+    <string>audio</string> </array>
+
+<key>NSBonjourServices</key>
+<array>
+    <string>_gideon-p2p._tcp</string>
+    <string>_gideon-p2p._udp</string>
+</array>
